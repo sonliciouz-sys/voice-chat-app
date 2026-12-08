@@ -1,0 +1,9 @@
+{
+ "name":"voicey-node-only",
+ "version":"1.0.0",
+ "private":true,
+ "description":"Voicey, original interface with Node.js voice signaling and core community backend",
+ "engines":{"node":">=22.13.0"},
+ "scripts":{"start":"node server.js","check":"node --check server.js"},
+ "dependencies":{"ws":"8.18.3"}
+}

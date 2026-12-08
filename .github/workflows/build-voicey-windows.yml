@@ -1,0 +1,80 @@
+name: Publish Voicey Windows Updates
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voicey-desktop-release
+  cancel-in-progress: true
+
+jobs:
+  build-publish:
+    name: Compile and publish Windows desktop installer
+    runs-on: windows-latest
+    steps:
+      - name: Checkout Voicey
+        uses: actions/checkout@v4
+      - name: Install Node.js for build checks
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Go for native Windows installer
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.23.x'
+      - name: Embed this GitHub repository and build number
+        shell: pwsh
+        run: |
+          $official = 'sonliciouz-sys/voice-chat-app'
+          if ('${{ github.repository }}' -ine $official) { throw 'This official Voicey updater must be published from ' + $official }
+          $info = @{ repository = $official; buildNumber = [int]"${{ github.run_number }}"; channel = 'stable' }
+          $info | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath 'desktop/update-config.json' -Encoding utf8
+          Write-Host "Building Voicey #${{ github.run_number }} for $official"
+      - name: Rebuild bundled desktop interface
+        run: node desktop/scripts/sync-ui.js
+      - name: Validate JavaScript
+        run: |
+          node --check desktop/main.js
+          node --check desktop/preload.js
+          node --check desktop/updater.js
+          node --check desktop/bridge.js
+          node --check desktop/ui/app.js
+          node --check desktop/ui/admin.js
+          node --check desktop/ui/desktop.js
+          node --check desktop/ui/desktop-updates.js
+      - name: Embed desktop files into the setup installer
+        run: python windows-installer/package_payload.py
+      - name: Build dedicated Windows uninstaller
+        shell: pwsh
+        run: |
+          go build -trimpath -ldflags '-H=windowsgui' -o windows-installer/voicey-uninstaller.exe windows-installer/uninstall/main.go
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Build Windows x64 Setup EXE
+        shell: pwsh
+        run: |
+          go build -trimpath -o Voicey-Setup-Windows-x64.exe windows-installer/main.go
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $hash = (Get-FileHash -LiteralPath 'Voicey-Setup-Windows-x64.exe' -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  Voicey-Setup-Windows-x64.exe`n" | Set-Content -LiteralPath 'Voicey-Setup-Windows-x64.exe.sha256' -Encoding ascii -NoNewline
+      - name: Upload installer to Actions artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: Voicey-Setup-Windows-build-${{ github.run_number }}
+          path: |
+            Voicey-Setup-Windows-x64.exe
+            Voicey-Setup-Windows-x64.exe.sha256
+          if-no-files-found: error
+          retention-days: 30
+      - name: Publish GitHub Release so installed apps auto-update
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "voicey-desktop-${{ github.run_number }}"
+          gh release create $tag Voicey-Setup-Windows-x64.exe Voicey-Setup-Windows-x64.exe.sha256 --latest --title "Voicey Desktop build ${{ github.run_number }}" --notes "Automatically published Windows desktop update from commit ${{ github.sha }}."
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

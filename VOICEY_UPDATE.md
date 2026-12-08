@@ -1,0 +1,1 @@
+Voicey rebrand: centered Voicey sidebar title, removed PRIVATE REALM badge and dropdown chevron. Updated visible RazaVoice branding across the site, admin, and page titles. All account data stays on Render persistent disk; keep DATA_DIR=/var/data. Deploy latest GitHub commit.

@@ -1,0 +1,2 @@
+# Cash manager gap fix
+The original admin.css had a legacy `.wallet-form label { flex: 1 1 170px }` rule. The newer cash manager uses column flex panels, so this caused each label to expand to ~170px high, creating large blank spaces. This release overrides the rule for cash manager labels and forces the fields to keep their natural height. A new CSS query version bypasses browser caching. No changes to database, API, or balances.

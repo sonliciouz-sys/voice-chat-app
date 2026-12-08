@@ -1,0 +1,906 @@
+[
+  {
+    "key": "cs2_ak_47_elite_build",
+    "name": "AK-47 | Elite Build",
+    "rarity": "common",
+    "icon": "🔫",
+    "reference_price_usd": 6,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_slate",
+    "name": "AK-47 | Slate",
+    "rarity": "common",
+    "icon": "🔫",
+    "reference_price_usd": 12,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_ice_coaled",
+    "name": "AK-47 | Ice Coaled",
+    "rarity": "common",
+    "icon": "🔫",
+    "reference_price_usd": 15,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_phantom_disruptor",
+    "name": "AK-47 | Phantom Disruptor",
+    "rarity": "uncommon",
+    "icon": "🔫",
+    "reference_price_usd": 20,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_redline",
+    "name": "AK-47 | Redline",
+    "rarity": "uncommon",
+    "icon": "🔫",
+    "reference_price_usd": 45,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_legion_of_anubis",
+    "name": "AK-47 | Legion of Anubis",
+    "rarity": "uncommon",
+    "icon": "🔫",
+    "reference_price_usd": 20,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_head_shot",
+    "name": "AK-47 | Head Shot",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 55,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_neon_rider",
+    "name": "AK-47 | Neon Rider",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 155,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_the_empress",
+    "name": "AK-47 | The Empress",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 105,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_bloodsport",
+    "name": "AK-47 | Bloodsport",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 180,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_asiimov",
+    "name": "AK-47 | Asiimov",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 135,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_fuel_injector",
+    "name": "AK-47 | Fuel Injector",
+    "rarity": "epic",
+    "icon": "🔫",
+    "reference_price_usd": 400,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_vulcan",
+    "name": "AK-47 | Vulcan",
+    "rarity": "epic",
+    "icon": "🔫",
+    "reference_price_usd": 650,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_case_hardened",
+    "name": "AK-47 | Case Hardened",
+    "rarity": "legendary",
+    "icon": "🔫",
+    "reference_price_usd": 950,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_fire_serpent",
+    "name": "AK-47 | Fire Serpent",
+    "rarity": "legendary",
+    "icon": "🔫",
+    "reference_price_usd": 1200,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_gold_arabesque",
+    "name": "AK-47 | Gold Arabesque",
+    "rarity": "mythic",
+    "icon": "🔫",
+    "reference_price_usd": 4000,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_ak_47_wild_lotus",
+    "name": "AK-47 | Wild Lotus",
+    "rarity": "mythic",
+    "icon": "🔫",
+    "reference_price_usd": 11000,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_atheris",
+    "name": "AWP | Atheris",
+    "rarity": "common",
+    "icon": "🎯",
+    "reference_price_usd": 10,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_paw",
+    "name": "AWP | PAW",
+    "rarity": "common",
+    "icon": "🎯",
+    "reference_price_usd": 9,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_mortis",
+    "name": "AWP | Mortis",
+    "rarity": "uncommon",
+    "icon": "🎯",
+    "reference_price_usd": 16,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_duality",
+    "name": "AWP | Duality",
+    "rarity": "uncommon",
+    "icon": "🎯",
+    "reference_price_usd": 20,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_chromatic_aberration",
+    "name": "AWP | Chromatic Aberration",
+    "rarity": "rare",
+    "icon": "🎯",
+    "reference_price_usd": 40,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_neo_noir",
+    "name": "AWP | Neo-Noir",
+    "rarity": "rare",
+    "icon": "🎯",
+    "reference_price_usd": 65,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_hyper_beast",
+    "name": "AWP | Hyper Beast",
+    "rarity": "rare",
+    "icon": "🎯",
+    "reference_price_usd": 85,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_wildfire",
+    "name": "AWP | Wildfire",
+    "rarity": "rare",
+    "icon": "🎯",
+    "reference_price_usd": 180,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_asiimov",
+    "name": "AWP | Asiimov",
+    "rarity": "epic",
+    "icon": "🎯",
+    "reference_price_usd": 180,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_containment_breach",
+    "name": "AWP | Containment Breach",
+    "rarity": "epic",
+    "icon": "🎯",
+    "reference_price_usd": 250,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_lightning_strike",
+    "name": "AWP | Lightning Strike",
+    "rarity": "epic",
+    "icon": "🎯",
+    "reference_price_usd": 600,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_graphite",
+    "name": "AWP | Graphite",
+    "rarity": "epic",
+    "icon": "🎯",
+    "reference_price_usd": 290,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_fade",
+    "name": "AWP | Fade",
+    "rarity": "legendary",
+    "icon": "🎯",
+    "reference_price_usd": 1400,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_medusa",
+    "name": "AWP | Medusa",
+    "rarity": "mythic",
+    "icon": "🎯",
+    "reference_price_usd": 3700,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_the_prince",
+    "name": "AWP | The Prince",
+    "rarity": "mythic",
+    "icon": "🎯",
+    "reference_price_usd": 2900,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_gungnir",
+    "name": "AWP | Gungnir",
+    "rarity": "mythic",
+    "icon": "🎯",
+    "reference_price_usd": 10500,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_awp_dragon_lore",
+    "name": "AWP | Dragon Lore",
+    "rarity": "mythic",
+    "icon": "🎯",
+    "reference_price_usd": 8500,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a4_desolate_space",
+    "name": "M4A4 | Desolate Space",
+    "rarity": "uncommon",
+    "icon": "🔫",
+    "reference_price_usd": 32,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a4_in_living_color",
+    "name": "M4A4 | In Living Color",
+    "rarity": "uncommon",
+    "icon": "🔫",
+    "reference_price_usd": 26,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a4_buzz_kill",
+    "name": "M4A4 | Buzz Kill",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 50,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a4_neo_noir",
+    "name": "M4A4 | Neo-Noir",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 65,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a4_temukau",
+    "name": "M4A4 | Temukau",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 100,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a4_the_emperor",
+    "name": "M4A4 | The Emperor",
+    "rarity": "epic",
+    "icon": "🔫",
+    "reference_price_usd": 160,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a4_poseidon",
+    "name": "M4A4 | Poseidon",
+    "rarity": "legendary",
+    "icon": "🔫",
+    "reference_price_usd": 1100,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a4_howl",
+    "name": "M4A4 | Howl",
+    "rarity": "mythic",
+    "icon": "🔫",
+    "reference_price_usd": 7500,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a1_s_nightmare",
+    "name": "M4A1-S | Nightmare",
+    "rarity": "common",
+    "icon": "🔫",
+    "reference_price_usd": 17,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a1_s_decimator",
+    "name": "M4A1-S | Decimator",
+    "rarity": "uncommon",
+    "icon": "🔫",
+    "reference_price_usd": 30,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a1_s_hyper_beast",
+    "name": "M4A1-S | Hyper Beast",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 60,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a1_s_player_two",
+    "name": "M4A1-S | Player Two",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 65,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a1_s_golden_coil",
+    "name": "M4A1-S | Golden Coil",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 75,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a1_s_printstream",
+    "name": "M4A1-S | Printstream",
+    "rarity": "epic",
+    "icon": "🔫",
+    "reference_price_usd": 350,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a1_s_chantico_s_fire",
+    "name": "M4A1-S | Chantico's Fire",
+    "rarity": "epic",
+    "icon": "🔫",
+    "reference_price_usd": 180,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a1_s_hot_rod",
+    "name": "M4A1-S | Hot Rod",
+    "rarity": "legendary",
+    "icon": "🔫",
+    "reference_price_usd": 1400,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a1_s_blue_phosphor",
+    "name": "M4A1-S | Blue Phosphor",
+    "rarity": "legendary",
+    "icon": "🔫",
+    "reference_price_usd": 700,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m4a1_s_knight",
+    "name": "M4A1-S | Knight",
+    "rarity": "mythic",
+    "icon": "🔫",
+    "reference_price_usd": 2300,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_desert_eagle_conspiracy",
+    "name": "Desert Eagle | Conspiracy",
+    "rarity": "common",
+    "icon": "🔫",
+    "reference_price_usd": 11,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_desert_eagle_mecha_industries",
+    "name": "Desert Eagle | Mecha Industries",
+    "rarity": "uncommon",
+    "icon": "🔫",
+    "reference_price_usd": 14,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_desert_eagle_ocean_drive",
+    "name": "Desert Eagle | Ocean Drive",
+    "rarity": "uncommon",
+    "icon": "🔫",
+    "reference_price_usd": 24,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_desert_eagle_kumicho_dragon",
+    "name": "Desert Eagle | Kumicho Dragon",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 31,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_desert_eagle_code_red",
+    "name": "Desert Eagle | Code Red",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 70,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_desert_eagle_printstream",
+    "name": "Desert Eagle | Printstream",
+    "rarity": "epic",
+    "icon": "🔫",
+    "reference_price_usd": 155,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_desert_eagle_blaze",
+    "name": "Desert Eagle | Blaze",
+    "rarity": "legendary",
+    "icon": "🔫",
+    "reference_price_usd": 800,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_usp_s_ticket_to_hell",
+    "name": "USP-S | Ticket to Hell",
+    "rarity": "common",
+    "icon": "🔫",
+    "reference_price_usd": 8,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_usp_s_cortex",
+    "name": "USP-S | Cortex",
+    "rarity": "uncommon",
+    "icon": "🔫",
+    "reference_price_usd": 14,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_usp_s_neo_noir",
+    "name": "USP-S | Neo-Noir",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 42,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_usp_s_the_traitor",
+    "name": "USP-S | The Traitor",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 45,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_usp_s_printstream",
+    "name": "USP-S | Printstream",
+    "rarity": "epic",
+    "icon": "🔫",
+    "reference_price_usd": 125,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_usp_s_kill_confirmed",
+    "name": "USP-S | Kill Confirmed",
+    "rarity": "epic",
+    "icon": "🔫",
+    "reference_price_usd": 170,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_usp_s_orion",
+    "name": "USP-S | Orion",
+    "rarity": "epic",
+    "icon": "🔫",
+    "reference_price_usd": 150,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_usp_s_whiteout",
+    "name": "USP-S | Whiteout",
+    "rarity": "legendary",
+    "icon": "🔫",
+    "reference_price_usd": 600,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_glock_18_candy_apple",
+    "name": "Glock-18 | Candy Apple",
+    "rarity": "common",
+    "icon": "🔫",
+    "reference_price_usd": 8,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_glock_18_moonrise",
+    "name": "Glock-18 | Moonrise",
+    "rarity": "common",
+    "icon": "🔫",
+    "reference_price_usd": 10,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_glock_18_water_elemental",
+    "name": "Glock-18 | Water Elemental",
+    "rarity": "uncommon",
+    "icon": "🔫",
+    "reference_price_usd": 25,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_glock_18_vogue",
+    "name": "Glock-18 | Vogue",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 22,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_glock_18_bullet_queen",
+    "name": "Glock-18 | Bullet Queen",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 25,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_glock_18_dragon_tattoo",
+    "name": "Glock-18 | Dragon Tattoo",
+    "rarity": "epic",
+    "icon": "🔫",
+    "reference_price_usd": 115,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_glock_18_gamma_doppler",
+    "name": "Glock-18 | Gamma Doppler",
+    "rarity": "legendary",
+    "icon": "🔫",
+    "reference_price_usd": 165,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_glock_18_fade",
+    "name": "Glock-18 | Fade",
+    "rarity": "legendary",
+    "icon": "🔫",
+    "reference_price_usd": 1350,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_p90_grim",
+    "name": "P90 | Grim",
+    "rarity": "common",
+    "icon": "🔫",
+    "reference_price_usd": 7,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_p90_chopper",
+    "name": "P90 | Chopper",
+    "rarity": "common",
+    "icon": "🔫",
+    "reference_price_usd": 6,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_p90_trigon",
+    "name": "P90 | Trigon",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 38,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_p90_asiimov",
+    "name": "P90 | Asiimov",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 65,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_p90_death_by_kitty",
+    "name": "P90 | Death by Kitty",
+    "rarity": "epic",
+    "icon": "🔫",
+    "reference_price_usd": 90,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_p90_shapewood",
+    "name": "P90 | Shapewood",
+    "rarity": "uncommon",
+    "icon": "🔫",
+    "reference_price_usd": 19,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_mac_10_sakkaku",
+    "name": "MAC-10 | Sakkaku",
+    "rarity": "common",
+    "icon": "🔫",
+    "reference_price_usd": 7,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_mac_10_disco_tech",
+    "name": "MAC-10 | Disco Tech",
+    "rarity": "uncommon",
+    "icon": "🔫",
+    "reference_price_usd": 13,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_mac_10_neon_rider",
+    "name": "MAC-10 | Neon Rider",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 35,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_mac_10_stalker",
+    "name": "MAC-10 | Stalker",
+    "rarity": "epic",
+    "icon": "🔫",
+    "reference_price_usd": 75,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_mp9_airlock",
+    "name": "MP9 | Airlock",
+    "rarity": "common",
+    "icon": "🔫",
+    "reference_price_usd": 11,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_mp9_food_chain",
+    "name": "MP9 | Food Chain",
+    "rarity": "uncommon",
+    "icon": "🔫",
+    "reference_price_usd": 12,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_mp9_hydra",
+    "name": "MP9 | Hydra",
+    "rarity": "rare",
+    "icon": "🔫",
+    "reference_price_usd": 25,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_mp9_starlight_protector",
+    "name": "MP9 | Starlight Protector",
+    "rarity": "epic",
+    "icon": "🔫",
+    "reference_price_usd": 32,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_karambit_tiger_tooth",
+    "name": "Karambit | Tiger Tooth",
+    "rarity": "legendary",
+    "icon": "🗡️",
+    "reference_price_usd": 1350,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_karambit_fade",
+    "name": "Karambit | Fade",
+    "rarity": "legendary",
+    "icon": "🗡️",
+    "reference_price_usd": 3000,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_karambit_crimson_web",
+    "name": "Karambit | Crimson Web",
+    "rarity": "legendary",
+    "icon": "🗡️",
+    "reference_price_usd": 1800,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_karambit_marble_fade",
+    "name": "Karambit | Marble Fade",
+    "rarity": "mythic",
+    "icon": "🗡️",
+    "reference_price_usd": 1850,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_karambit_case_hardened",
+    "name": "Karambit | Case Hardened",
+    "rarity": "mythic",
+    "icon": "🗡️",
+    "reference_price_usd": 2200,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_karambit_doppler",
+    "name": "Karambit | Doppler",
+    "rarity": "mythic",
+    "icon": "🗡️",
+    "reference_price_usd": 1900,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_karambit_lore",
+    "name": "Karambit | Lore",
+    "rarity": "mythic",
+    "icon": "🗡️",
+    "reference_price_usd": 2400,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m9_bayonet_doppler",
+    "name": "M9 Bayonet | Doppler",
+    "rarity": "legendary",
+    "icon": "🗡️",
+    "reference_price_usd": 1350,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m9_bayonet_fade",
+    "name": "M9 Bayonet | Fade",
+    "rarity": "legendary",
+    "icon": "🗡️",
+    "reference_price_usd": 1550,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m9_bayonet_crimson_web",
+    "name": "M9 Bayonet | Crimson Web",
+    "rarity": "legendary",
+    "icon": "🗡️",
+    "reference_price_usd": 1150,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m9_bayonet_lore",
+    "name": "M9 Bayonet | Lore",
+    "rarity": "mythic",
+    "icon": "🗡️",
+    "reference_price_usd": 1050,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_m9_bayonet_marble_fade",
+    "name": "M9 Bayonet | Marble Fade",
+    "rarity": "mythic",
+    "icon": "🗡️",
+    "reference_price_usd": 1250,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_butterfly_knife_slaughter",
+    "name": "Butterfly Knife | Slaughter",
+    "rarity": "legendary",
+    "icon": "🗡️",
+    "reference_price_usd": 1250,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_butterfly_knife_tiger_tooth",
+    "name": "Butterfly Knife | Tiger Tooth",
+    "rarity": "legendary",
+    "icon": "🗡️",
+    "reference_price_usd": 1550,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_butterfly_knife_marble_fade",
+    "name": "Butterfly Knife | Marble Fade",
+    "rarity": "mythic",
+    "icon": "🗡️",
+    "reference_price_usd": 2050,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_butterfly_knife_case_hardened",
+    "name": "Butterfly Knife | Case Hardened",
+    "rarity": "mythic",
+    "icon": "🗡️",
+    "reference_price_usd": 1750,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_butterfly_knife_doppler",
+    "name": "Butterfly Knife | Doppler",
+    "rarity": "mythic",
+    "icon": "🗡️",
+    "reference_price_usd": 2200,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_butterfly_knife_fade",
+    "name": "Butterfly Knife | Fade",
+    "rarity": "mythic",
+    "icon": "🗡️",
+    "reference_price_usd": 2700,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_sport_gloves_hedge_maze",
+    "name": "Sport Gloves | Hedge Maze",
+    "rarity": "mythic",
+    "icon": "🧤",
+    "reference_price_usd": 5100,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_sport_gloves_vice",
+    "name": "Sport Gloves | Vice",
+    "rarity": "mythic",
+    "icon": "🧤",
+    "reference_price_usd": 2700,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_sport_gloves_pandora_s_box",
+    "name": "Sport Gloves | Pandora's Box",
+    "rarity": "mythic",
+    "icon": "🧤",
+    "reference_price_usd": 7000,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_specialist_gloves_fade",
+    "name": "Specialist Gloves | Fade",
+    "rarity": "legendary",
+    "icon": "🧤",
+    "reference_price_usd": 850,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_specialist_gloves_crimson_kimono",
+    "name": "Specialist Gloves | Crimson Kimono",
+    "rarity": "mythic",
+    "icon": "🧤",
+    "reference_price_usd": 2800,
+    "is_cs2": true
+  },
+  {
+    "key": "cs2_driver_gloves_king_snake",
+    "name": "Driver Gloves | King Snake",
+    "rarity": "legendary",
+    "icon": "🧤",
+    "reference_price_usd": 1350,
+    "is_cs2": true
+  }
+]

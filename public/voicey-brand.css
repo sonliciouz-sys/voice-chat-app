@@ -1,0 +1,4 @@
+/* Voicey centered sidebar wordmark */
+.sidebar .brand{display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;padding:0 12px!important;flex-direction:row!important;min-height:63px!important}
+.sidebar .brand strong{display:block!important;width:auto!important;text-align:center!important;margin:0 auto!important;font-size:21px!important;font-weight:900!important;letter-spacing:-.8px!important;line-height:1.15!important}
+.sidebar .brand-subtitle,.sidebar .brand .chev{display:none!important}

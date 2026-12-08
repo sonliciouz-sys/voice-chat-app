@@ -1,0 +1,60 @@
+{
+  "name": "voicey-desktop",
+  "productName": "Voicey",
+  "version": "1.0.4",
+  "description": "Voicey native Windows desktop client — bundled Voicey UI, real-time voice, games, shop and tray controls",
+  "main": "main.js",
+  "author": "Voicey",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "sync-ui": "node scripts/sync-ui.js",
+    "start": "node scripts/sync-ui.js && electron .",
+    "build:win": "node scripts/sync-ui.js && electron-builder --win nsis --x64 --publish never",
+    "verify": "node scripts/sync-ui.js && node --check main.js && node --check preload.js && node --check bridge.js && node --check ui/app.js && node --check ui/admin.js && node --check ui/arcade.js && node --check ui/update.js && node --check updater.js && node --check ui/desktop.js && node --check ui/desktop-updates.js"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.voicey.desktop",
+    "productName": "Voicey",
+    "asar": true,
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "bridge.js",
+      "package.json",
+      "ui/**/*",
+      "assets/**/*",
+      "updater.js",
+      "update-config.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/voicey.ico",
+      "artifactName": "Voicey-Setup-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Voicey",
+      "uninstallDisplayName": "Voicey",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

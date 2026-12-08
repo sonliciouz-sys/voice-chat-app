@@ -1,0 +1,1 @@
+Admin wallet now has a separate searchable member directory (not tied to the 25-user admin table), amount presets up to $10M, add/remove controls, and transaction feedback. Upload to GitHub and deploy latest commit on Render. DATA_DIR=/var/data must remain set.

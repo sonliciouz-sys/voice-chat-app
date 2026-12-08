@@ -1,0 +1,1 @@
+Cash manager now uses compact content-height cards instead of stretched columns. Selecting a member displays their live SQLite wallet balance through an admin-only API. Balance refreshes after a successful adjustment. Upload the entire ZIP to GitHub and deploy latest commit on Render. Keep DATA_DIR=/var/data and the persistent disk unchanged.

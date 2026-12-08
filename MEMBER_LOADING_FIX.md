@@ -1,0 +1,1 @@
+Wallet member picker now uses the same admin_users endpoint as the working Admin user list. JavaScript cache version bumped to 5. Refresh /admin after deploying. The dropdown auto-selects the only member when just one exists. Persistent disk is untouched. Search results are paginated by admin_users (25 per page).

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0f1d">
+<title>Voicey · Admin Dashboard</title>
+<link rel="stylesheet" href="admin.css?v=__ASSET_VERSION__">
+<link rel="stylesheet" href="update.css?v=__ASSET_VERSION__"></head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <a class="brand" href="/" data-voicey-return><span class="brand-mark">R</span><span><strong>VOICEY</strong></span></a>
+    <span class="nav-label">WORKSPACE</span>
+    <a class="nav-link" href="/" data-voicey-return><span aria-hidden="true">⌂</span> Back to voice chat</a>
+    <a class="nav-link selected" href="/admin"><span aria-hidden="true">♟</span> User management</a>
+    <div class="sidebar-footer"><span class="secure-dot"></span><div><b>Access controlled</b><small>Owner / Administrator only</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><span>Voicey <span class="slash">/</span> Administration</span><a class="back-mobile" href="/" data-voicey-return>← Chat</a><span id="myRole" class="identity">Checking account…</span></header>
+    <div class="content">
+      <div class="page-heading"><div><p class="eyebrow">COMMUNITY CONTROL CENTER</p><h1>Manage your <em>community.</em></h1><p>View members, assign roles, and safely remove accounts.</p></div><button id="refresh" type="button" class="secondary-button">↻ Refresh</button></div>
+      <section class="stats" aria-label="Community overview">
+        <div class="stat"><span>REGISTERED MEMBERS</span><strong id="registered">—</strong><small>All accounts</small></div>
+        <div class="stat"><span>RECENTLY ONLINE</span><strong id="online">—</strong><small>Active in the last 2 minutes</small></div>
+        <div class="stat"><span>CONNECTED TO VOICE</span><strong id="inVoice">—</strong><small>Active voice sessions</small></div>
+      </section>
+      <section class="surface users-surface">
+        <div class="surface-title"><div><span class="eyebrow">USER DIRECTORY</span><h2>Members <span id="resultCount" class="count-pill">—</span></h2></div><div class="search"><label for="userSearch">Search by username</label><input id="userSearch" type="search" placeholder="Search members…" maxlength="64" autocomplete="off"></div></div>
+        <p class="hint">Owner cannot be deleted or demoted. Administrators can manage members and moderators; only the owner can appoint administrators.</p>
+        <div class="table-scroller"><table><thead><tr><th>USER</th><th>ROLE</th><th>STATUS</th><th>REGISTERED</th><th>ACTIONS</th></tr></thead><tbody id="usersBody"><tr><td colspan="5" class="empty">Loading members…</td></tr></tbody></table></div>
+        <div class="pagination"><span id="pageLabel">Page 1</span><div><button id="prevPage" class="secondary-button" type="button" disabled>← Previous</button><button id="nextPage" class="secondary-button" type="button" disabled>Next →</button></div></div>
+      </section>
+      <section class="surface wallet-surface" aria-label="Virtual cash manager">
+        <div class="wallet-header">
+          <div class="wallet-headline"><span class="wallet-icon">✦</span><div><span class="wallet-kicker">VOICEY · OWNER CONTROLS</span><h2>Cash manager</h2><p>Adjust member balances in seconds.</p></div></div>
+          <span class="wallet-limit">Up to $10M / transaction</span>
+        </div>
+        <form id="walletForm" class="wallet-form">
+          <div class="wallet-grid">
+            <div class="wallet-pane">
+              <div class="wallet-pane-title"><span class="wallet-step">01</span><strong>Member</strong></div>
+              <label for="walletSearch">Find account</label>
+              <input id="walletSearch" type="search" placeholder="Search username…" autocomplete="off" maxlength="64">
+              <label for="walletUser">Choose member</label>
+              <select id="walletUser" required><option value="">Loading members…</option></select>
+              <div class="wallet-member-summary">
+                <span class="wallet-avatar" id="walletAvatar">?</span>
+                <div class="wallet-member-info"><b id="walletSelectedName">Select a member</b><small id="walletMemberHint">Loading members…</small></div>
+                <div class="wallet-balance"><small>Current balance</small><strong id="walletBalance" aria-live="polite">—</strong></div>
+              </div>
+            </div>
+            <div class="wallet-pane">
+              <div class="wallet-pane-title"><span class="wallet-step">02</span><strong>Transaction</strong></div>
+              <label>Action</label>
+              <div class="wallet-mode"><button type="button" class="wallet-mode-btn selected" data-mode="add">＋ Add cash</button><button type="button" class="wallet-mode-btn" data-mode="remove">− Remove cash</button></div>
+              <input id="walletMode" type="hidden" value="add">
+              <label for="walletAmount">Amount (virtual USD)</label>
+              <div class="wallet-money"><span>$</span><input id="walletAmount" type="number" min="0.01" max="10000000" step="0.01" value="100000" required></div>
+              <div class="wallet-presets"><button type="button" data-amount="1000">$1K</button><button type="button" data-amount="10000">$10K</button><button type="button" data-amount="100000">$100K</button><button type="button" data-amount="1000000">$1M</button><button type="button" data-amount="10000000">$10M</button></div>
+            </div>
+          </div>
+          <div class="wallet-footer"><p id="walletStatus" role="status" aria-live="polite">Select a member and confirm your amount. Virtual cash has no real-world value.</p><button id="walletSubmit" type="submit" class="wallet-apply">＋ Add cash</button></div>
+        </form>
+      </section>
+      <section class="surface audit-surface"><div class="surface-title"><div><span class="eyebrow">ACCOUNTABILITY</span><h2>Recent admin activity</h2></div></div><div id="auditList" class="audit-list"><p class="hint">Loading recent changes…</p></div></section>
+      <p id="status" class="status" aria-live="polite"></p>
+    </div>
+  </main>
+</div>
+<dialog id="deleteDialog" aria-labelledby="deleteTitle" class="delete-dialog">
+ <form id="deleteForm" method="dialog">
+  <div class="dialog-symbol">!</div><h2 id="deleteTitle">Delete account?</h2>
+  <p>This permanently removes <strong id="deleteName">this member</strong>, including their account, chat messages, virtual balance, and game history. This cannot be undone.</p>
+  <label for="confirmName">Type the exact username to confirm</label><input id="confirmName" required autocomplete="off" spellcheck="false">
+  <label for="confirmPassword">Your own admin password</label><input id="confirmPassword" required type="password" autocomplete="current-password">
+  <p id="deleteError" class="dialog-error" role="alert"></p>
+  <div class="dialog-actions"><button type="button" id="cancelDelete" class="secondary-button">Cancel</button><button id="confirmDelete" type="submit" class="danger-button">Delete member permanently</button></div>
+ </form>
+</dialog>
+<script nonce="__CSP_NONCE__">window.RAZA_CSRF=__SESSION_CSRF__;window.RAZA_BUILD=__BUILD_ID__;</script>
+<script src="admin.js?v=__ASSET_VERSION__" defer></script>
+<script src="update.js?v=__ASSET_VERSION__" defer></script></body>
+</html>

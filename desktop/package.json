@@ -1,7 +1,7 @@
 {
   "name": "voicey-desktop",
   "productName": "Voicey",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Voicey native Windows desktop client — bundled Voicey UI, real-time voice, games, shop and tray controls",
   "main": "main.js",
   "author": "Voicey",

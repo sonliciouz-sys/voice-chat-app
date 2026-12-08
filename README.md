@@ -7,4 +7,4 @@ RazaVoice uses Node.js (no PHP, no Docker) and preserves the existing interface 
 - WebRTC/Opus voice with WebSocket signaling, ICE restart and peer recovery.
 - Optional TURN credentials are necessary for some restricted networks.
 
-**Start with `START_HERE.md`** for exact GitHub Desktop + Render upload/setup instructions and limitations.
+**Start with `START_HERE.md`** for exact GitHub Desktop + Render upload/setup instructions and limitations..
